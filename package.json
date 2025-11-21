@@ -1,0 +1,7 @@
+{
+  "name": "Backend",
+  "packageManager": "yarn@4.6.0",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
